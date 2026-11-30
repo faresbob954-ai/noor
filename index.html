@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نور — كل الذكاء المفتوح في مكان واحد</title>
+<meta name="description" content="منظومة واحدة تجمع أفضل 20 مشروع ذكاء اصطناعي مفتوح المصدر على GitHub: موديلات محلية، وكلاء، صور، صوت، وفيديو — بدون اشتراكات.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="veil" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="نور">
+    <span class="brand-mark"></span>
+    <span class="brand-name">NOOR</span>
+  </a>
+  <nav class="nav-links">
+    <a href="#projects">المشاريع</a>
+    <a href="#stack">المنظومة</a>
+    <a href="#run">التشغيل</a>
+  </nav>
+  <a class="nav-cta" href="#run">ابدأ مجانًا</a>
+</header>
+
+<main>
+
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <p class="eyebrow rv">20 مشروع مفتوح المصدر · بدون اشتراكات · بدون سيرفر</p>
+      <h1 class="rv">كل الذكاء المفتوح.<br><span class="grad">في مكان واحد.</span></h1>
+      <p class="lede rv">جمعت أفضل مشاريع الذكاء الاصطناعي المجانية على GitHub، ودمجتهم في منظومة واحدة تشتغل على جهازك: موديلات، وكلاء، صور، صوت، وفيديو.</p>
+      <div class="cta rv">
+        <a class="btn primary" href="#projects">شوف المشاريع</a>
+        <a class="btn ghost" href="#stack">المنظومة كاملة</a>
+      </div>
+    </div>
+    <div class="hero-foot">
+      <span>الأرقام محدثة من GitHub API — 30 نوفمبر 2026</span>
+      <span class="scroll-hint">مرر لتحت <i></i></span>
+    </div>
+  </section>
+
+  <section class="beats" id="beats">
+    <div class="beats-sticky">
+      <div class="beats-copy">
+        <article class="beat is-on" data-beat="0">
+          <p class="beat-kicker">01 — التشغيل</p>
+          <h2>موديلات كبيرة.<br>على جهازك.</h2>
+          <p>Ollama و llama.cpp بيشغلوا موديلات بحجم GPT على لابتوب عادي. من غير إنترنت، ومن غير ما بياناتك تطلع من البيت.</p>
+        </article>
+        <article class="beat" data-beat="1">
+          <p class="beat-kicker">02 — الوكلاء</p>
+          <h2>وكلاء ينفذوا.<br>مش بس يساعدوا.</h2>
+          <p>Dify و Langflow و n8n: تركب السيناريو مرة واحدة، وبعدها بيشتغل لوحده — يقرأ، يكتب، يبعت، ويرد.</p>
+        </article>
+        <article class="beat" data-beat="2">
+          <p class="beat-kicker">03 — الصورة والصوت</p>
+          <h2>استوديو كامل.<br>في فولدر.</h2>
+          <p>ComfyUI للصور والفيديو، VoiceStudio لاستنساخ الصوت والدبلجة، whisper.cpp للتفريغ. كله محلي وبجودة استوديو.</p>
+        </article>
+        <article class="beat" data-beat="3">
+          <p class="beat-kicker">04 — النتيجة</p>
+          <h2>فاتورة: صفر.</h2>
+          <p>مفيش اشتراك شهري، مفيش توكنز، مفيش حد بيسأل عن كارتك. كل حاجة مفتوحة المصدر وبتشتغل على جهازك.</p>
+        </article>
+      </div>
+      <div class="beat-dots" aria-hidden="true">
+        <span class="dot is-on"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="stat rv"><b data-count="20">0</b><span>مشروع مختار</span></div>
+    <div class="stat rv"><b data-count="2.4" data-suffix="M" data-decimals="1">0</b><span>نجمة على GitHub</span></div>
+    <div class="stat rv"><b data-count="7">0</b><span>طبقات متوصلة</span></div>
+    <div class="stat rv"><b data-count="0">0</b><span>جنيه في الشهر</span></div>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="section-head">
+      <p class="kicker rv">المكتبة</p>
+      <h2 class="rv">20 مشروع. مرتبين بالقيمة، مش بالنجوم.</h2>
+      <p class="sub rv">كل واحد فيهم بيعمل حاجة واحدة أحسن من غيره. دوس على أي كارت يفتح المستودد الأصلي على GitHub.</p>
+    </div>
+    <div class="tools rv">
+      <div class="chips" id="chips"></div>
+      <div class="search">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="ابحث باسم المشروع…" aria-label="بحث">
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>مفيش مشروع بالاسم ده. جرب كلمة تانية.</p>
+  </section>
+
+  <section class="stack" id="stack">
+    <div class="stack-head">
+      <p class="kicker rv">الدمج</p>
+      <h2 class="rv">مشروع واحد؟ لأ.<br>منظومة واحدة.</h2>
+      <p class="sub rv">الدمج الحقيقي مش إنك تلزق الكود في بعضه. الدمج إن السبع طبقات دول بيشغلوا مع بعض بأمر واحد، وكل طبقة بتاخد شغلها من اللي تحتها.</p>
+    </div>
+    <div class="layers" id="layers"></div>
+    <div class="stack-note rv">
+      <p><b>ملاحظة أمانة:</b> n8n و Dify و Open WebUI رخصتهم مش رخص OSI قياسية — GitHub بيعرضها "Other"، وفيها شروط استخدام. باقي المشاريع MIT / Apache / AGPL. الرخصة مكتوبة على كل كارت، راجعها قبل أي استخدام تجاري.</p>
+    </div>
+  </section>
+
+  <section class="run" id="run">
+    <div class="run-inner">
+      <div class="run-copy">
+        <p class="kicker rv">التشغيل</p>
+        <h2 class="rv">شغّله في 5 دقايق.</h2>
+        <p class="sub rv">ملف docker-compose واحد بيجيب Ollama و Open WebUI و n8n على جهازك. الباقي بيتضاف بنفس الطريقة من مستودد كل مشروع.</p>
+        <ul class="steps rv">
+          <li><span>1</span> نزّل الـ zip وفك الضغط</li>
+          <li><span>2</span> افتح فولدر <code>stack</code> في الترمنال</li>
+          <li><span>3</span> شغّل الأمر اللي جنبك</li>
+          <li><span>4</span> افتح <code>localhost:3000</code></li>
+        </ul>
+      </div>
+      <div class="terminal rv">
+        <div class="term-bar"><i></i><i></i><i></i><span>stack — zsh</span><button class="copy" id="copy" type="button">نسخ</button></div>
+        <pre id="cmd" dir="ltr"><span class="c"># 1) start the model server</span>
+docker compose up -d ollama
+
+<span class="c"># 2) pull a free model (qwen3, llama3, gemma3...)</span>
+docker exec -it ollama ollama pull qwen3
+
+<span class="c"># 3) start the whole stack</span>
+docker compose up -d
+
+<span class="c"># 4) open the UI</span>
+open http://localhost:3000</pre>
+      </div>
+    </div>
+    <div class="ports rv">
+      <div><b>Open WebUI</b><span>localhost:3000</span></div>
+      <div><b>n8n</b><span>localhost:5678</span></div>
+      <div><b>Ollama API</b><span>localhost:11434</span></div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="foot-top">
+      <div class="foot-brand"><span class="brand-mark"></span> NOOR</div>
+      <p>عينة أولية — مش منشورة على أي دومين. البيانات مقروءة من GitHub API بتاريخ 30 نوفمبر 2026.</p>
+    </div>
+    <div class="foot-links">
+      <a href="#projects">المشاريع</a>
+      <a href="#stack">المنظومة</a>
+      <a href="#run">التشغيل</a>
+      <a href="#top">فوق</a>
+    </div>
+  </footer>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
