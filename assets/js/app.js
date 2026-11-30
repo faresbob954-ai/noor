@@ -86,20 +86,31 @@
 
   /* ---------- layers ---------- */
   var LAYERS = [
-    { n: '01', name: 'Ollama', tag: 'التشغيل', role: 'بيشغّل الموديلات على الجهاز وبيقدّم API محلي لكل اللي فوقه.' },
-    { n: '02', name: 'Open WebUI', tag: 'الواجهة', role: 'شات كامل بالمستخدمين والصلاحيات، متوصل بالموديلات المحلية.' },
-    { n: '03', name: 'Firecrawl', tag: 'المعرفة', role: 'بيحوّل أي موقع أو مستند لبيانات نظيفة تغذي الوكلاء.' },
-    { n: '04', name: 'Dify', tag: 'الوكلاء', role: 'سيناريوهات و RAG بالسحب والإفلات، وتصديرهم API.' },
-    { n: '05', name: 'n8n', tag: 'الأتمتة', role: 'اللي بيربط المنظومة بالعالم: إيميل، شيتس، واتساب، 400+ خدمة.' },
-    { n: '06', name: 'ComfyUI', tag: 'الصورة', role: 'توليد صور وفيديو بسلسلة عُقد على كارت الشاشة.' },
-    { n: '07', name: 'VoiceStudio + whisper.cpp', tag: 'الصوت', role: 'استنساخ صوت ودبلجة وتفريغ، كله محلي وبدون API.' }
+    { n: '01', name: 'Ollama', tag: 'التشغيل', inStack: true,
+      role: 'بيشغّل الموديلات على الجهاز وبيقدّم API محلي. موجود في ملف البداية.' },
+    { n: '02', name: 'Open WebUI', tag: 'الواجهة', inStack: true,
+      role: 'شات بواجهة كاملة متوصل بـ Ollama. موجود في ملف البداية.' },
+    { n: '03', name: 'n8n', tag: 'الأتمتة', inStack: true,
+      role: 'أتمتة وربط خدمات. موجود في ملف البداية برخصته الخاصة (مش OSI).' },
+    { n: '04', name: 'Firecrawl', tag: 'المعرفة', inStack: false,
+      role: 'بيحوّل المواقع لبيانات نظيفة. مش في الملف: يحتاج مفتاح API أو نسخة self-host من مستودده.' },
+    { n: '05', name: 'Dify', tag: 'الوكلاء', inStack: false,
+      role: 'سيناريوهات وكلاء و RAG. مش في الملف: له ملف docker-compose خاص في مستودده.' },
+    { n: '06', name: 'ComfyUI', tag: 'الصورة', inStack: false,
+      role: 'توليد صور وفيديو بالعُقد. مش في الملف: مالوش صورة Docker رسمية، بيتثبت من مستودده.' },
+    { n: '07', name: 'VoiceStudio + whisper.cpp', tag: 'الصوت', inStack: false,
+      role: 'استنساخ صوت وتفريغ. مش في الملف: خطوات تثبيت من مستودد كل واحد.' }
   ];
   var layers = document.getElementById('layers');
   LAYERS.forEach(function (l) {
     var d = document.createElement('div');
     d.className = 'layer';
+    var badge = l.inStack
+      ? '<span class="l-badge in">في ملف البداية</span>'
+      : '<span class="l-badge out">تتضاف لوحدها</span>';
+    d.className = 'layer' + (l.inStack ? ' is-stack' : '');
     d.innerHTML = '<span class="num">' + l.n + '</span>' +
-      '<span class="l-name">' + l.name + ' <small>' + l.tag + '</small></span>' +
+      '<span class="l-name">' + l.name + ' <small>' + l.tag + '</small>' + badge + '</span>' +
       '<span class="l-role">' + l.role + '</span>';
     layers.appendChild(d);
   });
